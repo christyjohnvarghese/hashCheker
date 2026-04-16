@@ -16,7 +16,7 @@ def hash():
 def getFilePath():
     window.filename = filedialog.askopenfilename(title="select file to hash")
     print(window.filename)
-    file_label = tkinter.Label(frame, text=window.filename, bg="#333333", fg="#FFFFFF")
+    file_label = tkinter.Label(frame, text=window.filename, bg="#333333", fg="#FFFFFF", font=("Arial, 12"))
     file_hash_button = tkinter.Button(frame, text="hash", command=hash, bg="#0076B8", fg="#FFFFFF")
     file_label.grid(row=2, column=0, columnspan=2)
     file_hash_button.grid(row=3, column=0, columnspan=2, pady=10)
